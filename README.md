@@ -2,7 +2,10 @@
 
 Want **natural scrolling on your Mac trackpad** and **regular (reverse) scrolling on your mouse**? macOS links the two settings: change one and the other changes with it. ScrollSplit is a small, free, open source fix that gives each device its own natural scrolling toggle. It works with the Apple Magic Mouse.
 
-![ScrollSplit pane in System Settings with separate natural scrolling toggles for mouse and trackpad](docs/settings-pane.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/settings-pane-dark.png">
+  <img src="docs/settings-pane.png" alt="ScrollSplit pane in System Settings with separate natural scrolling toggles for mouse and trackpad" width="600">
+</picture>
 
 ## Choose a version
 
